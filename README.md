@@ -9,11 +9,11 @@ Masada duran, 0,75 mm ve 1 mm lehim telini ayrı ayrı süren kutu. Havyayı tel
 ## Durum: prototip, bitmiş ürün değil
 
 Denendi:
-- Havya teması algılanıyor, iki motor da dönüyor, ekran ve ayar düğmesi takılı.
+- Havya değince iki kanal da gerçek teli sürüyor (kısa beslemeler), ekran ve ayar düğmesi çalışıyor.
 - Gövde, çekmece, panel, mekanizma ve nozul tutucuları basıldı, takıldı.
 
 Henüz denenmedi:
-- Tel sürerek uzun süreli lehimleme ve verilen telin mm kalibrasyonu (`195 sayım/mm` hesapla bulundu).
+- Uzun süreli lehimleme ve verilen telin mm kalibrasyonu (`195 sayım/mm` hesapla bulundu).
 - Üst kapak (`kapak_on`, `kapak_arka`) ve nozul bileziği: kapak hiç basılmadı, bilezik basıldı ama takılıp denenmedi.
 
 Bilinen sorunlar:
