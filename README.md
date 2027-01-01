@@ -76,6 +76,8 @@ arduino-cli upload  -b esp32:esp32:esp32s2:CDCOnBoot=cdc -p <PORT> yazilim/lehim
 - Karar mantığı `besle.h` ve `temas.h` içinde, PC testi `yazilim/pc_testi/`.
 
 ## Baskı
+MakerWorld: https://makerworld.com/en/models/4002231-dual-channel-solder-wire-feeder-esp32-s2
+
 `stl/` içindeki parçalar; 0,2 mm katman, 3 duvar, desteksiz. Gövde PLA, kollar ile panel ve nozul tutucuları PETG basıldı. Her STL'den 1 adet, `kelepce` ve `nozul_bilezik` 2 adet.
 Mekanizma 9,6 mm dış çaplı dişliye göre çizildi; başka çapta dişli uymaz.
 
